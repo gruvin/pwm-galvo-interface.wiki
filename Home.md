@@ -4,6 +4,8 @@ This interface board takes two raw PWM (0-3.3V) inputs from a microcontroller, l
 
 ![https://raw.githubusercontent.com/wiki/gruvin/pwm-galvo-interface/images/laser-galvo-interface-3d.png](https://raw.githubusercontent.com/wiki/gruvin/pwm-galvo-interface/images/laser-galvo-interface-3d.png)
 
+The above image is about double actual size, on my iMac 27" screen.
+
 This design has been built and tested. It works surprisingly well. I run the PCM frequency at between 800KHz and 1MHz on the PWM input side (from an Arduino or Maximite, for example) and the results at the other end of the galvanometer interface, mirrors, laser etc is pretty darn good. 
 
 The high frequency PWM allows an order of magnitude higher laser direction precision. However, the board will work down to around 200KHz -- and lower if the LPF capacitance is increased. But then the laser starts to make rounded corners, instead of crisp, sharp turns of the kind I need for a project in mind.
