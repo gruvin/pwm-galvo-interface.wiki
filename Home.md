@@ -1,6 +1,6 @@
 Welcome to the pwm-galvo-interface wiki!
 
-This interface board takes two raw PWM (0-3.3V) inputs from a microcontroller, low pass filters them and translates the analogue result into two +/-5VDC, balanced outputs -- the latter being what many laser galvanometer drivers require as inputs.
+This interface board takes two raw PWM (0-3.3V) inputs from a microcontroller, low pass filters them and translates the analogue result into two +/-5VDC, balanced outputs -- the latter being what many laser galvanometer drivers require as inputs. Power (+/-15VDC) is acquired from one of the two galvanometer driver boards.
 
 ![https://raw.githubusercontent.com/wiki/gruvin/pwm-galvo-interface/images/laser-galvo-interface-3d.png](https://raw.githubusercontent.com/wiki/gruvin/pwm-galvo-interface/images/laser-galvo-interface-3d.png)
 
